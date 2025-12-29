@@ -1,0 +1,742 @@
+[
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "The largest n\u2208N such that 3n divides 50! is:",
+    "options": [
+      "(A) 21",
+      "(B) 22",
+      "(C) 20",
+      "(D) 23"
+    ],
+    "correct_option": "(B)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "For hyperbola H: a2x2\u200b\u2212b2y2\u200b=1 with focus at (10\u200b,0) and directrix x=10\u200b9\u200b. Find 9(e2+l).",
+    "options": [
+      "(A) 14",
+      "(B) 15",
+      "(C) 240",
+      "(D) 120"
+    ],
+    "correct_option": "(C)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Number of sequences of ten terms (0, 1, or 2) containing exactly five 1s and exactly three 2s.",
+    "options": [
+      "(A) 360",
+      "(B) 45",
+      "(C) 2520",
+      "(D) 1820"
+    ],
+    "correct_option": "(C)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Given twice differentiable f:R\u2192R and f\u2032(0)=1/2, find the value of 24f\u2032\u2032(35\u03c0\u200b).",
+    "options": [
+      "(A) 2",
+      "(B) -3",
+      "(C) 3",
+      "(D) -2"
+    ],
+    "correct_option": "(B)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Find the term independent of x in the expansion of ((x2/3+1\u2212x1/3)(x+1)\u200b\u2212(x\u2212x1/2)(x\u22121)\u200b)10.",
+    "options": [
+      "(A) 210",
+      "(B) 150",
+      "(C) 120",
+      "(D) 160"
+    ],
+    "correct_option": "(A)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Number of solutions for 22\u200bcos2\u03b8+(2\u22126\u200b)cos\u03b8\u22123\u200b=0 for \u03b8\u2208[\u22122\u03c0,2\u03c0].",
+    "options": [
+      "(A) 12",
+      "(B) 6",
+      "(C) 8",
+      "(D) 10"
+    ],
+    "correct_option": "(C)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "In an A.P. where \u2211k=112\u200ba2k\u22121\u200b=\u2212572\u200ba1\u200b, if \u2211k=1n\u200bak\u200b=0, find n.",
+    "options": [
+      "(A) 11",
+      "(B) 10",
+      "(C) 18",
+      "(D) 17"
+    ],
+    "correct_option": "(A)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Function f(x)=2x3\u22129ax2+12a2x+1 has max/min at p and q. If p2=q, find f(3).",
+    "options": [
+      "(A) 55",
+      "(B) 10",
+      "(C) 23",
+      "(D) 37"
+    ],
+    "correct_option": "(D)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "If Pn\u200b=\u03b1n+\u03b2n, P10\u200b=123, P9\u200b=76, P8\u200b=47, and P1\u200b=1, find the quadratic equation for 1/\u03b1,1/\u03b2.",
+    "options": [
+      "(A) x2\u2212x+1=0",
+      "(B) x2+x\u22121=0",
+      "(C) x2\u2212x\u22121=0",
+      "(D) x2+x+1=0"
+    ],
+    "correct_option": "(B)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "Value of \u03b13 if \u222b0e3\u200b[ex\u221211\u200b]dx=\u03b1\u2212loge\u200b2.",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Mathematics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "Thrice differentiable odd function f(x). Find 9f(loge\u200b3) if f\u2032\u2032(x)=f(x) and f\u2032(0)=3.",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Chemistry",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Identify aromatic compounds from a given list (a-h).",
+    "options": [
+      "(A) e, g aromatic;",
+      "(D) a, c, d, e, h aromatic..."
+    ],
+    "correct_option": "(D)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Chemistry",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Identify the IUPAC name of compound [E] formed from optically active alkyl halide C4\u200bH9\u200bBr.",
+    "options": [
+      "(A) But-2-yne",
+      "(B) Butan-2-ol",
+      "(C) Butan-2-one..."
+    ],
+    "correct_option": "(C)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Chemistry",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Which graph correctly represents KH\u200b at 1 bar for gases in water vs. temperature?",
+    "options": [
+      "(A)",
+      "(B)",
+      "(C)",
+      "(D) (Graphic options)"
+    ],
+    "correct_option": "(D)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Chemistry",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Vapour pressure of solution (1 mol A + 3 mol B) is 500 mmHg. Pure A is 200 mmHg. Find pure B.",
+    "options": [
+      "(A) 1400 mmHg, A;",
+      "(D) 600 mmHg, A"
+    ],
+    "correct_option": "(D)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Chemistry",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Mass of CaCl2\u200b formed from 250 mL of 0.76 M HCl reacting with 1000 g CaCO3\u200b.",
+    "options": [
+      "(A) 3.908 g",
+      "(B) 2.636 g",
+      "(C) 10.545 g",
+      "(D) 5.272 g"
+    ],
+    "correct_option": "(C)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Chemistry",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Hybridization of molecule with non-zero dipole and highest lone pairs on central atom (SO2\u200b,XeF2\u200b, etc).",
+    "options": [
+      "(A) sp3",
+      "(B) dsp2",
+      "(C) sp3d2",
+      "(D) sp3d"
+    ],
+    "correct_option": "(D)",
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Chemistry",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "Number of electrons in the eg\u200b orbital of [M(CN)6\u200b]4\u2212 where M is Mn, Cr, Co, or Fe.",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Chemistry",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "Weight of 0.1 mol of antiviral compound (P) in 10\u22121 g.",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": null,
+    "solution_text": "",
+    "question_image": "",
+    "explanation_image": ""
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "A light wave is propagating with plane wave fronts of the type $x+y+z=$ constant. The angle made by the direction of wave propagation with the x-axis is:",
+    "options": [
+      "(1) $\\cos^{-1}(\\\\frac{1}{\\\\sqrt{3}})$",
+      "(2) $\\cos^{-1}(\\\\frac{2}{3})$",
+      "(3) $\\cos^{-1}(\\\\frac{1}{3})$",
+      "(4) $\\cos^{-1}(\\\\sqrt{\\\\frac{2}{3}})$"
+    ],
+    "correct_option": "(1)",
+    "correct_answer": null,
+    "solution_text": "Direction of propagation is perpendicular to wavefront and symmetric about axes. $\\cos^2\\\\alpha + \\cos^2\\\\beta + \\cos^2\\\\gamma = 1$.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "The equation for real gas is given by $(P+\\\\frac{a}{V^{2}})(V-b)=RT$. The dimension of $ab^{-2}$ is equivalent to that of:",
+    "options": [
+      "(1) Planck's constant",
+      "(2) Compressibility",
+      "(3) Strain",
+      "(4) Energy density"
+    ],
+    "correct_option": "(4)",
+    "correct_answer": null,
+    "solution_text": "$[a] = [P][V^2] = ML^5T^{-2}$; $[b] = [V] = L^3$. $[ab^{-2}] = ML^{-1}T^{-2}$, which is Energy density.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "A cord is wound around a 10kg wheel (R=10cm). If a steady pull of 20N is applied, the angular velocity after the cord unwinds by 1m is:",
+    "options": [
+      "(1) 20 rad/s",
+      "(2) 30 rad/s",
+      "(3) 10 rad/s",
+      "(4) 0 rad/s"
+    ],
+    "correct_option": "(1)",
+    "correct_answer": null,
+    "solution_text": "$W_F = 20 \\\\times 1 = 20J = \\\\Delta KE = \\\\frac{1}{2}I\\\\omega^2$. $I = 0.1 kg \\\\cdot m^2$. $\\\\omega = 20 rad/sec$.",
+    "question_image": "",
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "A slanted object AB is placed by a convex lens ($f=20cm$). Angle made by image with principal axis is:",
+    "options": [
+      "(1) -\\\\alpha/2",
+      "(2) -45^\\\\circ",
+      "(3) +45^\\\\circ",
+      "(4) \\\\alpha"
+    ],
+    "correct_option": "(2)",
+    "correct_answer": null,
+    "solution_text": "$v=60cm, m=2$. Longitudinal magnification $dv = m^2 du = 4$. $h_i = 4$. $\\\\tan\\\\theta = -4/4 \\\\Rightarrow -45^\\\\circ$.",
+    "question_image": "",
+    "explanation_image": "[Image showing image A' formation]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Force on charge +q placed midway between two parallel plates with surface charge densities +\\\\sigma and -2\\\\sigma:",
+    "options": [
+      "(1) \\\\frac{\\\\sigma q}{4\\\\epsilon_0}",
+      "(2) \\\\frac{3\\\\sigma q}{2\\\\epsilon_0}",
+      "(3) \\\\frac{3\\\\sigma q}{4\\\\epsilon_0}",
+      "(4) \\\\frac{\\\\sigma q}{2\\\\epsilon_0}"
+    ],
+    "correct_option": "(2)",
+    "correct_answer": null,
+    "solution_text": "$E_{net} = \\\\frac{\\\\sigma}{2\\\\epsilon_0} - (-\\\\frac{2\\\\sigma}{2\\\\epsilon_0}) = \\\\frac{3\\\\sigma}{2\\\\epsilon_0}$. $F = qE$.",
+    "question_image": "",
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "River flows at 9km/h. Boat speed is 27km/h. It crosses in 30s at $150^\\\\circ$ to flow. Width is:",
+    "options": [
+      "(1) 300m",
+      "(2) 112.5m",
+      "(3) 75m",
+      "(4) 112.5\\\\sqrt{3}m"
+    ],
+    "correct_option": "(2)",
+    "correct_answer": null,
+    "solution_text": "$V_\\\\perp = 27 \\\\times \\\\cos 60^\\\\circ = 13.5 km/hr$. $S = Vt = 13.5 \\\\times \\\\frac{5}{18} \\\\times 30 = 112.5m$.",
+    "question_image": null,
+    "explanation_image": "[Vector diagram of boat velocity]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Point charges +q at origin and +9q at (d,0,0). Point where electric field vanishes is:",
+    "options": [
+      "(1) cite_start",
+      "(2) (d/4,0,0)",
+      "(3) (3d/4,0,0)",
+      "(4) (d/3,0,0)"
+    ],
+    "correct_option": "(2)",
+    "correct_answer": null,
+    "solution_text": "$\\\\frac{kq}{x^2} = \\\\frac{k9q}{(d-x)^2} \\\\Rightarrow \\\\frac{d-x}{x} = 3 \\\\Rightarrow x = d/4$.",
+    "question_image": null,
+    "explanation_image": "[Diagram of charges q and 9q]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Mobile battery rated 4.2V, 5800 mAh. Energy stored when fully charged:",
+    "options": [
+      "(1) 43.8 kJ",
+      "(2) 48.7 kJ",
+      "(3) 87.7 kJ",
+      "(4) 24.4 kJ"
+    ],
+    "correct_option": "(3)",
+    "correct_answer": null,
+    "solution_text": "$Energy = V \\\\cdot q = 4.2 \\\\times 5800 \\\\times 10^{-3} \\\\times 3600 \\\\approx 87.7 kJ$.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Resultant of $x_1=\\\\sqrt{7}\\\\sin 5t$ and $x_2=2\\\\sqrt{7}\\\\sin(5t+\\\\pi/3)$. Max acceleration is $x \\\\times 10^{-2} ms^{-2}$. $x=$:",
+    "options": [
+      "(1) 175",
+      "(2) 25\\\\sqrt{7}",
+      "(3) 5\\\\sqrt{7}",
+      "(4) 125"
+    ],
+    "correct_option": "(1)",
+    "correct_answer": null,
+    "solution_text": "Resultant amplitude $A=7$. $a_{max} = A\\\\omega^2 = 7 \\\\times 25 = 175 cm/s^2$.",
+    "question_image": null,
+    "explanation_image": "[Phasor diagram for SHM]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Relationship between magnetic susceptibility ($\\\\chi$) and magnetic permeability ($\\\\mu$):",
+    "options": [
+      "(1) \\\\chi=\\\\frac{\\\\mu}{\\\\mu_0}-1",
+      "(2) \\\\chi=\\\\frac{\\\\mu_r}{\\\\mu_0}+1",
+      "(3) \\\\chi=\\\\mu_r+1",
+      "(4) \\\\chi=1-\\\\frac{\\\\mu}{\\\\mu_0}"
+    ],
+    "correct_option": "(1)",
+    "correct_answer": null,
+    "solution_text": "$\\\\mu_r = 1 + \\\\chi$ and $\\\\mu_r = \\\\mu/\\\\mu_0$. Thus $\\\\chi = \\\\frac{\\\\mu}{\\\\mu_0} - 1$.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Zener diode ($V_Z=5V, V_{in}=25V, R_s=400\\\\Omega$). Zener current is 4x load current. $I_L$ and $R_L$:",
+    "options": [
+      "(1) 20mA, 250\\\\Omega",
+      "(2) 10A, 0.5\\\\Omega",
+      "(3) 0.02mA, 250\\\\Omega",
+      "(4) 10mA, 500\\\\Omega"
+    ],
+    "correct_option": "(4)",
+    "correct_answer": null,
+    "solution_text": "$I_{total} = (25-5)/400 = 50mA$. $I_Z + I_L = 50mA; 4I_L + I_L = 50mA \\\\Rightarrow I_L = 10mA$. $R_L = 5/0.01 = 500\\\\Omega$.",
+    "question_image": null,
+    "explanation_image": "[Zener regulator circuit]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "In an adiabatic process, which statement is true?",
+    "options": [
+      "(1) Molar heat capacity infinite",
+      "(2) W = \\\\Delta U",
+      "(3) Molar heat capacity zero",
+      "(4) U decreases as T increases"
+    ],
+    "correct_option": "(3)",
+    "correct_answer": null,
+    "solution_text": "For adiabatic, $dQ=0$, so Molar heat capacity $C = dQ/dT = 0$.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Square lamina OABC (10cm) pivoted at O. If stationary, magnitude of F is:",
+    "options": [
+      "(1) 20 N",
+      "(2) 0",
+      "(3) 10 N",
+      "(4) 10\\\\sqrt{2} N"
+    ],
+    "correct_option": "(3)",
+    "correct_answer": null,
+    "solution_text": "Torque about O must be zero. $\\\\tau_O = 10\\\\ell - F\\\\ell = 0 \\\\Rightarrow F = 10N$.",
+    "question_image": "[Diagram of square lamina OABC with forces]",
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "$B_1$ at center of coil, $B_2$ at axial distance $x$. If $x:R=3:4$, $B_2/B_1$ is:",
+    "options": [
+      "(1) 4:5",
+      "(2) 16:25",
+      "(3) 64:125",
+      "(4) 25:16"
+    ],
+    "correct_option": "(3)",
+    "correct_answer": null,
+    "solution_text": "$B_2/B_1 = \\\\sin^3\\\\theta$. Given $x:R=3:4$, $\\\\sin\\\\theta = R/\\\\sqrt{R^2+x^2} = 4/5$. Ratio = $(4/5)^3 = 64/125$.",
+    "question_image": null,
+    "explanation_image": "[Diagram of circular coil with point P]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Bohr model: Compare ground state H energy with $He^+$ (1st excited) and $Li^{++}$ (2nd excited).",
+    "options": [
+      "(1) B, D only",
+      "(2) A, B only",
+      "(3) A, D only",
+      "(4) A, C only"
+    ],
+    "correct_option": "(2)",
+    "correct_answer": null,
+    "solution_text": "$E \\\\propto Z^2/n^2$. H ($1^2/1^2=1$). $He^+$ excited ($2^2/2^2=1$). $Li^{++}$ excited ($3^2/3^2=1$). A and B are correct.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Rod MOI is $\\\\alpha$. Cut in two and joined as a cross. New MOI about center is:",
+    "options": [
+      "(1) \\\\alpha",
+      "(2) \\\\alpha/4",
+      "(3) \\\\alpha/8",
+      "(4) \\\\alpha/2"
+    ],
+    "correct_option": "(2)",
+    "correct_answer": null,
+    "solution_text": "Original $\\\\alpha = ML^2/12$. New system is two rods of mass $M/2$ and length $L/2$. Total MOI = $2 \\\\times [(M/2)(L/2)^2/12] = ML^2/48 = \\\\alpha/4$.",
+    "question_image": null,
+    "explanation_image": "[Diagram of rod and cross shape]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Spherical surface separates $n_1=1$ and $n_2=1.5$ ($R=0.4m$). Distance of image of object O is:",
+    "options": [
+      "(1) 0.24m right",
+      "(2) 0.4m left",
+      "(3) 0.24m left",
+      "(4) 0.4m right"
+    ],
+    "correct_option": "(2)",
+    "correct_answer": null,
+    "solution_text": "$\\\\frac{1.5}{v} - \\\\frac{1}{-0.2} = \\\\frac{1.5-1}{0.4} \\\\Rightarrow v = -0.4m$ (left).",
+    "question_image": "",
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Match List-I (Viscosity, Intensity, Pressure gradient, Compressibility) with List-II (Dimensions).",
+    "options": [
+      "(1) A-I, B-IV...",
+      "(2) A-IV, B-I, C-II, D-III",
+      "(3) A-IV, B-II...",
+      "(4) A-II, B-III..."
+    ],
+    "correct_option": "(2)",
+    "correct_answer": null,
+    "solution_text": "Viscosity: $ML^{-1}T^{-1}$. Intensity: $MT^{-3}$. Press. Grad: $ML^{-2}T^{-2}$. Comp: $M^{-1}LT^2$.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Bob (100mg, +10\\\\mu C) on string (1m) near sheet at $45^\\\\circ$. Charge density \\\\sigma of sheet is:",
+    "options": [
+      "(1) 0.885 nC/m^2",
+      "(2) 17.7 nC/m^2",
+      "(3) 885 nC/m^2",
+      "(4) 1.77 nC/m^2"
+    ],
+    "correct_option": "(4)",
+    "correct_answer": null,
+    "solution_text": "$q(\\\\frac{\\\\sigma}{2\\\\epsilon_0}) = mg \\\\tan 45^\\\\circ \\\\Rightarrow \\\\sigma = \\\\frac{2\\\\epsilon_0 mg}{q} = 1.77 nC/m^2$.",
+    "question_image": "",
+    "explanation_image": "[Free body diagram of bob]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "MCQ",
+    "question_text": "Electron (KE from light) hits plate at A, curves in B-field, hits plate at B. Distance AB is:",
+    "options": [
+      "(1) \\\\frac{\\\\sqrt{2m(\\\\frac{hc}{\\\\lambda}-\\\\phi)}}{eB}",
+      "(3) \\\\frac{\\\\sqrt{8m(\\\\frac{hc}{\\\\lambda}-\\\\phi)}}{eB}"
+    ],
+    "correct_option": "(3)",
+    "correct_answer": null,
+    "solution_text": "$d_{AB} = 2R = 2\\\\frac{p}{eB} = \\\\frac{2\\\\sqrt{2m(KE)}}{eB} = \\\\frac{\\\\sqrt{8m(KE)}}{eB}$.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "Partitioned vessel. Window at 3m depth. Water one side, liquid ($1.5 \\\\times 10^3$) other. Force to keep door shut:",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": 150.0,
+    "solution_text": "$F_{ext} = (\\\\rho_l - \\\\rho_w)ghA = (500) \\\\times 10 \\\\times 3 \\\\times (100 \\\\times 10^{-4}) = 150 N$.",
+    "question_image": null,
+    "explanation_image": "[Diagram of door/hinge forces]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "Steel wire (2m, $Y=2\\\\times10^{11}$). Poisson ratio 0.2, trans. strain $10^{-3}$. Potential energy density is $\\\\__ \\\\times 10^5$:",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": 25.0,
+    "solution_text": "Long. strain $\\\\epsilon = 10^{-3}/0.2 = 5 \\\\times 10^{-3}$. $u = \\\\frac{1}{2}Y\\\\epsilon^2 = 25 \\\\times 10^5 J/m^3$.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "Single slit diffraction (628 nm). Angular separation between 2nd left and 3rd right minima is $30^\\\\circ$. Slit width (\\\\mu m):",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": 6.0,
+    "solution_text": "$\\\\theta = (2\\\\lambda/a) + (3\\\\lambda/a) = 5\\\\lambda/a$. $\\\\pi/6 = 5(628 \\\\times 10^{-9})/a \\\\Rightarrow a \\\\approx 6 \\\\mu m$.",
+    "question_image": null,
+    "explanation_image": "[Diagram of angular separation]"
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "\\\\gamma_A (monoatomic), \\\\gamma_B (polyatomic, 3T+3R+1V modes). \\\\frac{\\\\gamma_A}{\\\\gamma_B} = (1+\\\\frac{1}{n}). n=:",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": 3.0,
+    "solution_text": "$f_A=3, \\\\gamma_A=5/3$. $f_B=3+3+2(1)=8, \\\\gamma_B=10/8$. Ratio $40/30 = 1 + 1/3 \\\\Rightarrow n=3$.",
+    "question_image": null,
+    "explanation_image": null
+  },
+  {
+    "subject": "Physics",
+    "exam_name": "JEE",
+    "paper_date": "2024-01-27",
+    "type": "NUMERICAL",
+    "question_text": "Travel $x$ at $v_1=5 m/s$, then $3x/2$ at $v_2$. Average velocity is $50/7 m/s$. $v_2=$:",
+    "options": null,
+    "correct_option": null,
+    "correct_answer": 10.0,
+    "solution_text": "$V_{avg} = \\\\frac{x + 1.5x}{(x/5) + (1.5x/v_2)}$. $50/7 = 2.5 / (0.2 + 1.5/v_2) \\\\Rightarrow v_2 = 10 m/s$.",
+    "question_image": null,
+    "explanation_image": null
+  }
+]
